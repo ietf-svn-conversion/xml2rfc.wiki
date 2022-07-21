@@ -1,3 +1,5 @@
+[Home] | [GettingStarted] | [Contributing] | [Development Instructions] | [Code of Conduct]
+
 # Development Instructions
 
 Read [GettingStarted] and [Contributing] guides first.
@@ -16,7 +18,7 @@ This binds your current working directory to the docker image using `-v ${PWD}:/
 ## Create a working branch
 
 Next, create a working branch from your fork and switch to the working branch.
-See **Creating a Fork** and **Create a Local Branch** sections in [Contributing] guide for more information.
+See **Creating a Fork** and **Create a Local Branch** sections in the [Contributing] guide for more information.
 
 ## Run yestests
 
@@ -56,8 +58,11 @@ When you are happy with the changes. Run tests on all supported python environme
 tox -e py37,py38,py39,py310
 ```
 
-Push your changes and create PR. See **Create a Pull Request** section in [Contributing] guide for more information.
+Push your changes and create PR. See **Create a Pull Request** section in the [Contributing] guide for more information.
 
+[Home]: https://github.com/ietf-tools/xml2rfc/wiki/Home
 [GettingStarted]: https://github.com/ietf-tools/xml2rfc#getting-started
 [Contributing]: https://github.com/ietf-tools/.github/blob/main/CONTRIBUTING.md
+[Development Instructions]: https://github.com/ietf-tools/xml2rfc/wiki/Development-Instructions
+[Code of Conduct]: https://github.com/ietf-tools/.github/blob/main/CODE_OF_CONDUCT.md
 [Makefile]: https://github.com/ietf-tools/xml2rfc/blob/main/Makefile
