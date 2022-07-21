@@ -1,4 +1,4 @@
-[Home] | [GettingStarted] | [Contributing] | [Code of Conduct]
+[Home] | [GettingStarted] | [Contributing] | [Development Instructions] | [Code of Conduct]
 
 # xml2rfc
 
@@ -9,6 +9,7 @@ The [IETF] uses a specific format for the standards and other documents it publi
 [Home]: https://github.com/ietf-tools/xml2rfc/wiki/Home
 [GettingStarted]: https://github.com/ietf-tools/xml2rfc#getting-started
 [Contributing]: https://github.com/ietf-tools/.github/blob/main/CONTRIBUTING.md
+[Development Instructions]: https://github.com/ietf-tools/xml2rfc/wiki/Development-Instructions
 [Code of Conduct]: https://github.com/ietf-tools/.github/blob/main/CODE_OF_CONDUCT.md
 [IETF]: https://www.ietf.org/
 [RFCs]: https://www.rfc-editor.org/
