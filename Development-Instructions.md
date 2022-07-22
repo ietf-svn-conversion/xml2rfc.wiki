@@ -60,6 +60,23 @@ tox -e py37,py38,py39,py310
 
 Push your changes and create PR. See **Create a Pull Request** section in the [Contributing] guide for more information.
 
+## Source code breakdown
+This is not a complete breakdown of xml2rfc source code but rather an introduction of the important places to lookout.
+
+| File/directory                | Purpose                                                                |
+|-------------------------------|------------------------------------------------------------------------|
+| `xml2rfc/`                    | This directory contains all the Python files for the xml2rfc.          |
+| `xml2rfc/run.py`              | This file defines the xml2rfc commandline options.                     |
+| `xml2rfc/writers/text.py`     | Text rendering logic                                                   |
+| `xml2rfc/writers/html.py`     | HTML rendering logic, used for PDF rending too.                        |
+| `xml2rfc/writers/pdf.py`      | PDF rendering logic.                                                   |
+| `xml2rfc/writers/preptool.py` | Prep tool logic.                                                       |
+| `xml2rfc/writers/v2v3.py`     | v2v3 conversion logic.                                                 |
+| `xml2rfc/data/xml2rfc.css`    | CSS used by HTML & PDF.                                                |
+| `xml2rfc/data/v3.rng`         | xml2rfc v3 RELAX NG schema.                                            |
+| `xml2rfc/templates/doc.yaml`  | xml2rfc documentation. This is used to create the manpage as well.     |
+| `tests/input/`                | Input files for the test suite. See `Makefile` for how these are used. |
+
 [Home]: https://github.com/ietf-tools/xml2rfc/wiki/Home
 [GettingStarted]: https://github.com/ietf-tools/xml2rfc#getting-started
 [Contributing]: https://github.com/ietf-tools/.github/blob/main/CONTRIBUTING.md
