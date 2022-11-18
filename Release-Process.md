@@ -35,6 +35,12 @@ CC: rfc-markdown@ietf.org
 SUBJECT: New xml2rfc release: vX.Y.Z
 ```
 
+# Changing signing keys
+
+When you plan to change keys, add the new key to that same location (i.e., export two keys in a single ASCII-armored blob to this same file). Make at least one release with the updated `XML2RFC-OPENPGP-KEYS.txt`, signed by the "old" key. This provides a cryptographic trail for anyone who needs to confirm the handover.
+
+Once you start making releases signed by the "new" key, you can update `XML2RFC-OPENPGP-KEYS.txt` to only include the current key.
+
 [Home]: https://github.com/ietf-tools/xml2rfc/wiki/Home
 [GettingStarted]: https://github.com/ietf-tools/xml2rfc#getting-started
 [Contributing]: https://github.com/ietf-tools/.github/blob/main/CONTRIBUTING.md
