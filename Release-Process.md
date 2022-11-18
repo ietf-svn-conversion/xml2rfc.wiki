@@ -34,3 +34,10 @@ TO: xml2rfc-dev@ietf.org, xml2rfc@ietf.org, tools-discuss@ietf.org
 CC: rfc-markdown@ietf.org
 SUBJECT: New xml2rfc release: vX.Y.Z
 ```
+
+[Home]: https://github.com/ietf-tools/xml2rfc/wiki/Home
+[GettingStarted]: https://github.com/ietf-tools/xml2rfc#getting-started
+[Contributing]: https://github.com/ietf-tools/.github/blob/main/CONTRIBUTING.md
+[Development Instructions]: https://github.com/ietf-tools/xml2rfc/wiki/Development-Instructions
+[Code of Conduct]: https://github.com/ietf-tools/.github/blob/main/CODE_OF_CONDUCT.md
+[Makefile]: https://github.com/ietf-tools/xml2rfc/blob/main/Makefile
