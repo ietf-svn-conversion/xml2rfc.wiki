@@ -27,7 +27,7 @@ Because of this reason, run the `yestests` before you change anything.
 You can run `yestests` with the following command.
 
 ```
-tox -e py38 yestests
+tox -e py310 -- yestests
 ```
 
 `py38` is the Python version (Python 3.8) that you want to run tests on this can be anything from `py37`, `py38`, `py39`, `py310`.
@@ -50,7 +50,7 @@ It might be easier to run `tox -e py38 yestests` and inspect the test output for
 You can run only a certain set of tests with tox. Inspect [Makefile] for test names.
 For example, run only index tests:
 ```
-tox -e py39 indextest
+tox -e py310 -- indextest
 ```
 
 When you are happy with the changes. Run tests on all supported python environments with the following command:
