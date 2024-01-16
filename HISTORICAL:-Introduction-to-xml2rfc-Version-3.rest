@@ -69,7 +69,8 @@ legacy (``v2``) and new ``v3`` processing blocks.  Noteworthy is that the ``--v3
 controls the path taken to reach the output renderers; it does not restrict
 the input file format.
 
-.. image:: https://github.com/ietf-tools/xml2rfc/raw/main/doc/xml2rfc3flow.svg
+.. image:: https://github.com/ietf-tools/xml2rfc/assets/1027692/4c0774ff-45f6-4822-8733-fdc36df7eec5
+
 
 Diagram Notes
 -------------
